@@ -1,0 +1,33 @@
+2026-03-03 14:10:26,742 - INFO - Reading file: input.txt
+2026-03-03 14:10:26,743 - ERROR - Unexpected error: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+2026-03-03 14:10:26,743 - INFO - process_file executed in 0.0008 seconds
+2026-03-03 14:11:31,701 - INFO - Reading file: input.txt
+2026-03-03 14:11:31,703 - INFO - UTF-8 failed, trying UTF-16 encoding
+2026-03-03 14:11:31,741 - INFO - Writing processed data to output file
+2026-03-03 14:11:31,745 - INFO - Processing completed successfully
+2026-03-03 14:11:31,746 - INFO - process_file executed in 0.0444 seconds
+2026-03-03 14:14:11,162 - INFO - Reading file: input.txt
+2026-03-03 14:14:11,163 - INFO - UTF-8 failed, trying UTF-16 encoding
+2026-03-03 14:14:11,164 - INFO - Writing processed data to output file
+2026-03-03 14:14:11,192 - INFO - Processing completed successfully
+2026-03-03 14:14:11,193 - INFO - process_file executed in 0.0308 seconds
+2026-03-03 14:14:20,464 - INFO - Reading file: input.txt
+2026-03-03 14:14:20,464 - INFO - UTF-8 failed, trying UTF-16 encoding
+2026-03-03 14:14:20,465 - INFO - Writing processed data to output file
+2026-03-03 14:14:20,465 - INFO - Processing completed successfully
+2026-03-03 14:14:20,466 - INFO - process_file executed in 0.0017 seconds
+2026-03-03 14:16:22,375 - INFO - Reading file: input.txt
+2026-03-03 14:16:22,375 - INFO - UTF-8 failed, trying UTF-16 encoding
+2026-03-03 14:16:22,376 - INFO - Writing processed data to output file
+2026-03-03 14:16:22,377 - INFO - Processing completed successfully
+2026-03-03 14:16:22,377 - INFO - process_file executed in 0.0019 seconds
+2026-03-03 14:17:09,260 - INFO - Reading file: input.txt
+2026-03-03 14:17:09,260 - INFO - UTF-8 failed, trying UTF-16 encoding
+2026-03-03 14:17:09,262 - INFO - Writing processed data to output file
+2026-03-03 14:17:09,262 - INFO - Processing completed successfully
+2026-03-03 14:17:09,263 - INFO - process_file executed in 0.0029 seconds
+2026-03-03 14:17:40,473 - INFO - Reading file: input.txt
+2026-03-03 14:17:40,474 - INFO - UTF-8 failed, trying UTF-16 encoding
+2026-03-03 14:17:40,475 - INFO - Writing processed data to output file
+2026-03-03 14:17:40,476 - INFO - Processing completed successfully
+2026-03-03 14:17:40,476 - INFO - process_file executed in 0.0025 seconds
