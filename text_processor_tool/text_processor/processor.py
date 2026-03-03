@@ -6,8 +6,6 @@ from text_processor.utils import log_execution_time
 def process_file(input_path, output_path):
     try:
         logging.info(f"Reading file: {input_path}")
-
-        # Try UTF-8 first, fallback to UTF-16
         try:
             with open(input_path, "r", encoding="utf-8") as file:
                 text = file.read()
